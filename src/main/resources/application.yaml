@@ -1,0 +1,24 @@
+# Server Configuration
+server:
+  port: 9292
+
+# Kafka Configuration
+spring:
+  kafka:
+    bootstrap-servers: localhost:9092
+
+# Application Topics
+app:
+  kafka:
+    topics:
+      default: my-topic
+      orders: order-topic
+    consumer:
+      group-id: my-consumer-group
+
+# Logging
+logging:
+  level:
+    org.apache.kafka: INFO
+    org.springframework.kafka: INFO
+    com.kafkaPrac.kafka: DEBUG
